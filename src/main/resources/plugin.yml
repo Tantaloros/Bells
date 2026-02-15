@@ -1,0 +1,16 @@
+name: Bells
+version: '${project.version}'
+main: com.Bells.Bells
+api-version: '1.21'
+softdepend: [Vault]
+commands:
+  bells:
+    description: Manage bells (balance, deposit, admin tools)
+    usage: /bells [balance|deposit|give|take] [player] [amount]
+permissions:
+  bells.admin:
+    description: Allows giving/taking bells
+    default: op
+  bells.deposit:
+    description: Allows depositing bell items
+    default: true
